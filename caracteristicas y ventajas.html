@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CSS — Características y ventajas</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header>
+    <div class="container">
+      <h1>CSS — Características y ventajas</h1>
+      <nav>
+        <a href="index.html">Página principal</a>
+        <a href="origen y evolucion.html">Su origen y evolución</a>
+        <a href="aplicaciones preacticas.html">Aplicaciones prácticas</a>
+        <a href="caracteristicas y ventajas.html">Características y ventajas</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+ 
+    <div class="card">
+      <h2>Principios fundamentales de CSS</h2>
+      <p>
+        CSS se basa en un conjunto de principios que lo distinguen de otros lenguajes de programación
+        y que explican su eficacia. Entre ellos destacan <strong>la cascada</strong>, 
+        <strong>la herencia</strong> y <strong>la especificidad</strong>.
+      </p>
+      <ul>
+        <li><strong>Cascada:</strong> establece un orden de prioridad entre las reglas declaradas. 
+        Cuando dos estilos entran en conflicto, el navegador determina cuál aplicar en función de 
+        su jerarquía y del lugar en el que fueron declarados.</li>
+        <li><strong>Herencia:</strong> permite que ciertos estilos definidos para un elemento padre 
+        se transmitan automáticamente a sus elementos hijos. Por ejemplo, si se establece una tipografía 
+        general en la etiqueta <code>body</code>, todos los párrafos y encabezados la heredarán salvo que se indique lo contrario.</li>
+        <li><strong>Especificidad:</strong> determina qué tan concreto es un selector. Un estilo aplicado 
+        a un identificador (<code>#id</code>) tendrá más peso que uno aplicado a una clase (<code>.clase</code>), 
+        y este más que uno aplicado a una etiqueta general (<code>p</code>, <code>h1</code>).</li>
+      </ul>
+    </div>
+
+    <div class="card">
+      <h2>Ventajas principales</h2>
+      <ul>
+        <li><strong>Separación:</strong> contenido y diseño se mantienen independientes.</li>
+        <li><strong>Reutilización:</strong> un solo archivo da estilo a varias páginas.</li>
+        <li><strong>Compatibilidad:</strong> funciona en la mayoría de navegadores.</li>
+        <li><strong>Adaptabilidad:</strong> diseño para móviles y pantallas grandes.</li>
+      </ul>
+    </div>
+
+    <div class="card">
+      <h2>Otras ventajas de CSS</h2>
+      <ul>
+        <li><strong>Ahorra tiempo:</strong> tras crear un estilo CSS para un elemento HTML, puedes reutilizarlo en múltiples páginas.</li>
+        <li><strong>Carga más rápida:</strong> al no repetir atributos de estilo en cada etiqueta, se reduce el código y mejora el rendimiento.</li>
+        <li><strong>Facilidad de cambios:</strong> basta con modificar la hoja de estilos para aplicar actualizaciones globales a todo el sitio.</li>
+      </ul>
+    </div>
+
+    <div class="card">
+      <h3>Ejemplo de estilos globales</h3>
+      <pre><code>body {
+  background-color: #f9fafc;
+  font-family: Arial, sans-serif;
+}
+
+h1 {
+  color: #2b6cb0;
+}</code></pre>
+    </div>
+  </main>
+
+  <footer>
+    <div class="container">
+      <p>© juan velazquez — CSS explicado.</p>
+    </div>
+  </footer>
+</body>
+</html>
+
